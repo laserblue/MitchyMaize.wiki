@@ -6,6 +6,13 @@
 ( http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457 )
 
 [Plant Breeding Technician IT Guide](http://how-to.wikia.com/wiki/Guide_Plant_Breeding_Technician_IT)
+
+[Socratic Arts Goal-Based Scenario Tool](http://www.socraticarts.com/solutions/technology-solutions/goal-based-scenario-tool)
+
+I am going to try to work with GitHub and Cloud 9
+[Cloud 9](https://c9.io/)
+
+[Gimp Online](https://www.rollapp.com/app/gimp)
 ***
 
 1. Conversion/replacement of code and art from Sphere 2d RPG
