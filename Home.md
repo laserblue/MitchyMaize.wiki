@@ -10,6 +10,7 @@
 [Socratic Arts Goal-Based Scenario Tool](http://www.socraticarts.com/solutions/technology-solutions/goal-based-scenario-tool)
 
 I am going to try to work with GitHub and Cloud 9
+
 [Cloud 9](https://c9.io/)
 
 [Gimp Online](https://www.rollapp.com/app/gimp)
@@ -31,3 +32,12 @@ I am going to try to work with GitHub and Cloud 9
 6. Full code for opening scene
 7. full code for first fantasy adventure
  
+
+***
+Licensing
+
+Soil and maize plant tileset created by Daniel Eddeland (some tiles have been slightly modified)
+
+http://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements
+
+***
