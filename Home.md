@@ -9,7 +9,9 @@
 
 [Socratic Arts Goal-Based Scenario Tool](http://www.socraticarts.com/solutions/technology-solutions/goal-based-scenario-tool)
 
-I am going to try to work with GitHub and Cloud 9
+I am going to try to work with Phaser in Javascript with GitHub and Cloud 9
+
+[Phaser](http://phaser.io/)
 
 [Cloud 9](https://c9.io/)
 
@@ -36,8 +38,10 @@ I am going to try to work with GitHub and Cloud 9
 ***
 Licensing
 
-Soil and maize plant tileset created by Daniel Eddeland (some tiles have been slightly modified)
+Soil and maize plant tileset created by Daniel Eddeland (some tiles have been slightly modified).
 
 http://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements
+
+Prototype Sprite stand-ins Aranix and Namida by Metallix from the Sphere 2d RPG game, "Trial and Error". 
 
 ***
