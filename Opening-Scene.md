@@ -15,7 +15,7 @@ Opening Scene (Walking east on rural gravel road at dawn)
       1st floor UNLOCKED: Workroom, entry stairwell
       1st floor LOCKED: Garage, seed storage room
 
-      2nd fllor UNLOCKED: stairwell, washrooms, kitchen
+      2nd floor UNLOCKED: stairwell, washrooms, kitchen
       2nd floor LOCKED: breeder's office, conference room, secretary's office, file room, other offices, garage
 
       NPC - elderly man stamping numbers onto coin envelopes 
