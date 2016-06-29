@@ -1,14 +1,17 @@
 Scene 1: ground floor Workroom
-Old man NPC at counter with back tp player: Eh? What's that you say? You will have to speak up! I have waxy ears! I didn't hear you come in! 
 
+NPC (Old man at counter with back to player): Eh? What's that you say? You will have to speak up! I have waxy ears! I didn't hear you come in! 
 
-Possible Player dialog choices 
-   Player: Is it a dry wax or a moist wax? (player misunderstands NPC joke.)
-   Player: Good morning! or other greeting
-   Player: Who are you? or What is your name?: 
-   What are you doing? 
+Possible Player dialog choices   
+
+   Player: Is it a dry wax or a moist wax? (player misunderstands NPC joke about ear wax)  
+   Player: Good morning! or other greeting  
+   Player: Who are you? or What is your name?  
+   Player: What are you doing? 
+
 
 NPC Replies  
+
 background info re: waxy ears joke
 http://udel.edu/~mcdonald/mythearwax.html
 http://www.gbhealthwatch.com/Trait-Earwax.php
