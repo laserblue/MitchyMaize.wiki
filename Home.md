@@ -19,20 +19,28 @@ I am going to try to work with Phaser in Javascript with GitHub and Cloud 9
 ***
 
 1. Conversion/replacement of code and art from Sphere 2d RPG
-2. Phaser version of the 2d RPG
-3. Stub artwork:
-   *  title screen
+2. Build Phaser version of the 2d RPG (add code to bypass stubbed initial setup, title screen and menu code etc.)
+3. Create Tilemap for first floor workroom, stairs, 2nd floor hallway, kitchen. locked rooms masks and lock graphic
+4. Use Aranix spriteset as stand-in until Player Character(s) spritesets created and movement code in place.  
+   (use mobile touch methods as default and cursor keys for desktop computers)
+5. elderly man NPC sprite for first scene. Use simpe shape for stand-in
+6. first scene dialog (see Dialog page of this Wiki)
+7. create artwork for objects on counter (blank envelopes, numbered envelopes, number stamper etc.) in 1st scene and workstation HUD (zoomed in desktop workstation) and number stamping animation for NPC and player.
+
+Stub code and artwork:
+   *  index.html
+   * Phaser program states and game loop (boot.js, preloader/loader.js, menu.js, game/app.js)
+   * title screen and title cutscene
    * menu
-   * pause game,
-   * opening scene,
-   * interior of facility,
-   *  blanking of rooms and lock graphics,
-   * exterior of facility
-   * exterior fields
-4. code outline w/stubs
-5. stub art (circles,stickmen for characters etc)
-6. Full code for opening scene
-7. full code for first fantasy adventure
+   * options menu
+   * pause game image,
+   * opening scene tilemap and cut scene animation
+   * exterior of facility (use open game art building tiles as stand-ins)
+   * exterior fields (use LPC farming tileset)
+5. code outline w/stubs (states, game loop)
+6. use stub art (circles,stickmen for characters etc)
+7. Write full code for opening scene 
+8. Write full code for first fantasy adventure (What a Knight!)
  
 
 ***
