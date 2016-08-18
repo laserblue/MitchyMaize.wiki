@@ -1,4 +1,8 @@
 # **Welcome to the MitchyMaize wiki!**
+
+To view the game as completed so far, click on the following link:
+https://laserblue.github.io/MitchyMaize/
+
 [Mitchy's Maize](http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457/item115466522) 
 ( http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457/item115466522 )
 
