@@ -63,4 +63,7 @@ Prototype Sprite stand-ins Aranix and Namida by Metallix from the Sphere 2d RPG 
 
 The game folder holds code written by Matt McFarland on GithHub for a menu system. I am not sure how to bring it into the project such as by forking, so I just cut and pasted the code. It will be used as a stand-in until original artwork can be created.
 https://github.com/MattMcFarland/phaser-menu-system
+
+I am using some images from Wikimedia Commons as temporary stand-ins for the splash screen, logo and menu system. I will post the attributions here ASAP.
+ 
 ***
