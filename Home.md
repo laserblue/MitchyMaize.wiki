@@ -66,4 +66,13 @@ https://github.com/MattMcFarland/phaser-menu-system
 
 I am using some images from Wikimedia Commons as temporary stand-ins for the splash screen, logo and menu system. I will post the attributions here ASAP.
  
+https://commons.wikimedia.org/wiki/File:NRCSOH07012_-_Ohio_(717402)(NRCS_Photo_Gallery).jpg
+Photo courtesy of USDA Natural Resources Conservation Service.
+
+https://commons.wikimedia.org/wiki/File:%C3%89p%C3%B4ne_-_r%C3%A9colte_du_ma%C3%AFs01.jpg
+by Spedona
+This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic license.
+
+https://commons.wikimedia.org/wiki/File:Maisstoppelveld_in_de_sneeuw.JPG
+
 ***
