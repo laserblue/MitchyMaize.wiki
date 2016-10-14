@@ -8,14 +8,14 @@
 8. create artwork for objects on counter (blank envelopes, numbered envelopes, number stamper etc.) in 1st scene and workstation HUD (zoomed in desktop workstation) and number stamping animation for NPC and player.
 9. Stub code and artwork:
 
-index.html
-Phaser program states and game loop (boot.js, preloader/loader.js, menu.js, game/app.js)
-Use Matt McFarland's Phaser-Menu-System title screen and title cutscene menu options menu
-pause game image,(night movement of planter in rain along gravel road with hazard lights flashing like in a rock concert and windshield wipers wiping.
-opening scene tilemap and cut scene animation
-exterior of facility (use open game art building tiles as stand-ins)
-exterior fields (use LPC farming tileset)
-code outline w/stubs (states, game loop)
-use stub art (circles,stickmen for characters etc)
-Write full code for opening scene
-Write full code for first fantasy adventure (What a Knight!)
+* index.html
+* Phaser program states and game loop (boot.js, preloader/loader.js, menu.js, game/app.js)
+* Use Matt McFarland's Phaser-Menu-System title screen and title cutscene menu options menu
+* pause game image,(night movement of planter in rain along gravel road with hazard lights flashing like in a rock concert and windshield wipers of following pickup wiping.
+* opening scene tilemap and cut scene animation
+* exterior of facility (use open game art building tiles as stand-ins)
+* exterior fields (use LPC farming tileset)
+* code outline w/stubs (states, game loop)
+* use stub art (circles,stickmen for characters etc)
+* Write full code for opening scene
+* Write full code for first fantasy adventure (What a Knight!)
