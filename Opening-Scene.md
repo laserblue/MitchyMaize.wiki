@@ -2,6 +2,7 @@ Opening Scene (Walking east on rural gravel road at dawn)
 
 **Research station building exterior** 
    * house/ building tiles
+  NB: PEARLTREES MATERIAL HAS BEEN DELETED
    [Rough prototype pics](http://www.pearltrees.com/paulchanceygowan/research-building-exterior/id11927323#l983)
    * Soil, gravel road, gravel driveway, cement sidewalk, grass tiles, (car tiles - not this scene)
    * Player character sprite w/ 8-way walk (maybe 4 to start)
