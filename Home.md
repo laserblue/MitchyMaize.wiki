@@ -4,12 +4,15 @@ To view the game as completed so far, click on the following link:
 https://laserblue.github.io/MitchyMaize/
 
 For more information about this project see the following:
-
+----------------------------------------------------------------------------
+NOTE: The Pearltrees material has been deleted
+DELETED
 [Mitchy's Maize](http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457/item115466522) 
-( http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457/item115466522 )
+( http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457/item115466522 ) 
 
 [About Mitchy's Maize](http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457)
 ( http://www.pearltrees.com/paulchanceygowan/mitchy-maize/id11803457 )
+-----------------------------------------------------------------------------
 
 [Plant Breeding Technician IT Guide](http://how-to.wikia.com/wiki/Guide_Plant_Breeding_Technician_IT)
 
